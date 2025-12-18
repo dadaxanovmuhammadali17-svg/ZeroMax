@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    color: #1a1a1a;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+
+.header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-ichida {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+    color: #ff5722;
+}
+
+.menu a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.telefon {
+    background: #0b2c5d;
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.hero {
+    background: #0b2c5d;
+    color: #fff;
+    padding: 60px 0;
+}
+
+.hero-ichida {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.hero-matn {
+    flex: 1;
+}
+
+.hero-matn h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero-blok {
+    background: #132f5e;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.btn-qizil {
+    background: #ff5722;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+.afzalliklar {
+    margin-top: -40px;
+}
+
+.afzalliklar-ichida {
+    display: flex;
+    gap: 20px;
+}
+
+.afzallik {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+}
+
+
+.stat {
+    margin-top: 60px;
+}
+
+.stat-ichida {
+    display: flex;
+    gap: 20px;
+}
+
+.stat-blok {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+}
+
+
+@media (max-width: 900px) {
+    .hero-ichida,
+    .afzalliklar-ichida,
+    .stat-ichida {
+        flex-direction: column;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hero-blok {
+        width: 100%;
+    }
+}
